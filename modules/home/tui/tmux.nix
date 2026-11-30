@@ -73,7 +73,7 @@
         ################
 
         # Enable passthrough for images
-        set -gq allow-passthrough on
+        set -gq allow-passthrough all
 
 
         # Update files on focus (using for vim)
